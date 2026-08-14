@@ -16,4 +16,9 @@ Questa repo è **pubblica**: chiunque può scaricare l'APK **senza account GitHu
 ## 🛟 Problemi?
 
 - Se il download non parte, prova un altro browser o apri il link da computer.
-- Per la guida completa al playtest, chiedi il file `GUIDA-PLAYTEST.md` al game leader.
+- Se vedi "Impossibile connettersi" nell'app, il server del coordinatore è spento o in riavvio — riprova più tardi.
+- Per problemi di gioco, segnala al coordinatore: cosa stavi facendo, cosa è successo, quando, e uno screenshot se possibile.
+
+## 📖 Guida completa al playtest
+
+Apri **`GUIDA-PLAYTEST.md`** (in questa repo): installazione, primo accesso, come si gioca, limiti noti del playtest.
