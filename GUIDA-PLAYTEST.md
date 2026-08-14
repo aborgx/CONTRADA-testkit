@@ -1,4 +1,4 @@
-# Guida al Playtest — CONTRADA (Reggio Calabria)
+# Guida al Playtest — REdiREGGIO (Reggio Calabria)
 
 > **Stato:** playtest 1 (MVP) · 12/08/2026 · backend in container, **APK remoto** (4G/qualsiasi rete) o LAN.
 > Regole attive: **sfida_libera** + budget **doppia_mossa** (`default_v1`).
@@ -19,7 +19,7 @@ scuola, qualsiasi Wi-Fi) — si connette al server tramite tunnel HTTPS sicuro.
 
 ## 2. Primo accesso
 
-1. Apri CONTRADA. Ti verrà chiesto uno **pseudonimo** — scegline uno riconoscibile
+1. Apri REdiREGGIO. Ti verrà chiesto uno **pseudonimo** — scegline uno riconoscibile
    (es. `Aki_1`, `Marco_RC`). Non serve password: lo pseudonimo È il tuo account.
 2. Al primo accesso si apre **IL TUO VESSILLO**: scegli i colori, tocca le celle della
    griglia **5×5** e premi **SALVA**. Il vessillo verrà mostrato sulle tue bandiere.
@@ -97,4 +97,4 @@ tecnici o log: dietro le quinte il gioco registra già eventi anonimi di telemet
 
 ---
 
-**Grazie per aver testato CONTRADA!** 🚩 Ogni bandiera piantata è un passo verso il lancio.
+**Grazie per aver testato REdiREGGIO!** 🚩 Ogni bandiera piantata è un passo verso il lancio.
